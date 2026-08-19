@@ -19,5 +19,10 @@ test('Verify OrangeHRM Login', async ({ page }) => {
         await adminPage.clickAddNewAdminButton();
         await adminPage.clickUserRoleDropdownIcon('Admin');  // Call the method with the desired dropdown value
         await adminPage.clickStatusDropdownIcon('Enabled');  // Call the method with the desired dropdown value
+        await adminPage.enterEmployeeName();
+        await adminPage.enterUsername();
+        await adminPage.enterUserPassword();
+        await adminPage.enterUserConfirmPassword();
+        await adminPage.clickUserSaveButton();
 
 })
